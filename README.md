@@ -4,6 +4,7 @@
 
 <p align="center">
 [![Documentation](https://img.shields.io/badge/Docs-MkDocs_Material-indigo?logo=materialformkdocs)](https://medmo13.github.io/holomorphic-kan/)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25308799.svg)](https://doi.org/10.5281/zenodo.25308799)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 [![Python 3.9+](https://img.shields.io/badge/python-3.9%2B-blue.svg)](https://www.python.org/)
 [![JAX](https://img.shields.io/badge/backend-JAX%20%2B%20Equinox-orange.svg)](https://github.com/google/jax)
@@ -91,6 +92,7 @@ python examples/02_iq_classification.py
   author  = {Benaissa, Mohammed},
   title   = {{CVKAN}: Complex-Valued Kolmogorov-Arnold Networks in JAX},
   year    = {2024},
+  doi     = {10.5281/zenodo.25308799},
   url     = {https://github.com/medmo13/holomorphic-kan},
   license = {MIT}
 }
