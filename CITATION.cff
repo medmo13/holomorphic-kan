@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+title: "CVKAN: Complex-Valued Kolmogorov-Arnold Networks in JAX"
+message: "If you use this software in academic work, please cite it using the metadata below."
+type: software
+version: "0.1.0"
+authors:
+  - family-names: Benaissa
+    given-names: Mohammed
+license: MIT
+repository-code: "https://github.com/medmo13/holomorphic-kan"
+keywords:
+  - kolmogorov-arnold networks
+  - complex-valued neural networks
+  - jax
+  - equinox
+  - wirtinger calculus

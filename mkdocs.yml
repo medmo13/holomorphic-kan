@@ -1,0 +1,54 @@
+site_name: "CVKAN (holomorphic-kan)"
+site_description: "JAX and Equinox library for Complex-Valued Kolmogorov-Arnold Networks with Wirtinger calculus."
+site_url: "https://medmo13.github.io/holomorphic-kan/"
+repo_url: "https://github.com/medmo13/holomorphic-kan"
+repo_name: "medmo13/holomorphic-kan"
+edit_uri: "edit/main/docs/"
+
+theme:
+  name: material
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: indigo
+      accent: cyan
+      toggle:
+        icon: material/brightness-7
+        name: Switch to dark mode
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: indigo
+      accent: cyan
+      toggle:
+        icon: material/brightness-4
+        name: Switch to light mode
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.top
+    - content.code.copy
+    - search.suggest
+    - search.highlight
+
+markdown_extensions:
+  - admonition
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.arithmatex:
+      generic: true
+
+extra_javascript:
+  - javascripts/mathjax.js
+  - https://unpkg.com/mathjax@3/es5/tex-mml-chtml.js
+
+nav:
+  - Overview: index.md
+  - Installation: installation.md
+  - Usage: usage.md
+  - Methods & Math: methods.md
+  - Verification: verification.md
